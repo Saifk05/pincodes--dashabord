@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { MapComponent } from './components/map/map.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  imports: [MapComponent]
 })
-export class App {
-  protected readonly title = signal('ondc-map');
-}
+export class AppComponent {}

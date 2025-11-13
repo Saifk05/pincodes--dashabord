@@ -1,0 +1,10 @@
+<div class="filter-box">
+  <select [(ngModel)]="selectedPin">
+    <option value="">All Pincodes</option>
+    <option *ngFor="let p of pincodes" [value]="p">{{ p }}</option>
+  </select>
+
+  <button (click)="applyFilter()">Filter</button>
+</div>
+
+<div id="map"></div>
